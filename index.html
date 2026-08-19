@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Activity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>MY ACTIVITY</h1>
+    
+</header>
+
+<nav class="main-nav" aria-label="Main navigation">
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+    </button>
+    <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills" class="nav-button">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<main>
+    <section id="home" class="highlight">
+        <h2>Welcome To my website</h2>
+        <p>This is my portfolio website.</p>
+        <img src="https://www.magnific.com/photos/beautiful" alt="butterfly on the flower">
+    </section>
+
+    <section id="projects" class="project-item">
+        <h2>My Projects</h2>
+        <p>Hello! My name is Arjay L. Quilantang. I am a third-year student
+            taking a course in Information Technology.
+        <br>
+            I am interested in web development, programming, and creating websites.
+            I enjoy learning new technologies
+        <br> and improving my technical skills. grr
+        </p>
+    </section>
+
+    <section id="about" class="featured">
+        <h2>About Me</h2>
+        <p>With great knowledge comes responsibility.</p>
+        <a href="#projects" class="button">View Projects</a>
+    </section>
+
+
+    <section id="skills" class="skills-section">
+        <h2>My Skills</h2>
+        <ul>
+            <li>baskitbul</li>
+            <li>Web Development</li>
+            <li>Programming slight</li>
+            <li>roblox</li>
+        </ul>
+    </section>
+</main>
+
+<aside id="contact">
+    <h3>Contact</h3>
+    <p>Email: quilantanga@email.com</p>
+</aside>
+
+<footer>
+    <p>© 2026 MY ACTIVITY</p>
+</footer>
+
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+    });
+</script>
+
+</body>
+</html>
